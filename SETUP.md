@@ -8,3 +8,19 @@
 [Love letter to PI | Lucas Meijer](https://www.youtube.com/watch?v=fdbXNWkpPMY)
 -> improve you agent harness/repo friendliness -> analyze the whole session
 -> /share with pi -> manual review -> prompt "Find places the agent went in a wrong direction, only to later figure out the right way.", "Make me recommendations on what I could have added to the repo that would have helped the agent reach its goal faster."
+
+### MCP
+
+If absolutely necessary MCP tools can be exposed with [MCPorter/Pi-bridge](https://github.com/mavam/pi-mcporter)
+
+You can preload mcp tools so they get amended to the system prompt and you save the initial mcporter search/describe steps
+and depending on MCP server get instructions from the tools:
+
+.pi/agent/mcporter.json
+
+```bash
+{
+   "timeoutMs": 3000,
+   "mode": "preload"
+}
+```
