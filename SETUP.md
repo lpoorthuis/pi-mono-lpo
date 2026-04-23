@@ -24,3 +24,11 @@ and depending on MCP server get instructions from the tools:
    "mode": "preload"
 }
 ```
+
+## direnv
+
+Use `direnv` to load MCP servers over env var dependant on `$PWD`
+
+## review session for system prompt
+
+https://pi.dev/session/#d4ce533cedbd60040f2622dc3db950e2
